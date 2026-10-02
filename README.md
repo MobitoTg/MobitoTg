@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://mbitopm.com/media/profile.webp" alt="Morgan Bryant" width="180" />
-
 # Morgan Bryant
 
 **PRODUCT MANAGER II, MOBILE & AI · VINSOLUTIONS**
