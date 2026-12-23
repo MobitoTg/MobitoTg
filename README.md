@@ -2,64 +2,44 @@
 
 # Morgan Bryant
 
-**PRODUCT MANAGER II, MOBILE & AI · VINSOLUTIONS**
+**Product manager. I build with AI agents, at work and at home.**
 
-I lead the native iOS and Android CRM that 42,000 dealership staff run their day out of.<br/>
-I lead discovery with working prototypes, not documents.
-
-[mbitopm.com](https://mbitopm.com) · [Work](https://mbitopm.com/work) · [LinkedIn](https://www.linkedin.com/in/morganbryantmgmt/)
+[mbitopm.com](https://mbitopm.com) · [LinkedIn](https://www.linkedin.com/in/morganbryantmgmt/)
 
 </div>
 
 <br/>
 
-### ABOUT
-
-I'm a product manager who builds with AI agents and knows the dealership floor firsthand. I've spent 14 years in operations and product, 8 of them in automotive software at Cox Automotive.
-
-I build prototypes in our production codebase with AI agents, so the team reacts to a real build before we commit to anything.
+I like building with agents. At work, that means working prototypes in our production codebase, so the team reacts to a real build before we commit to anything. At home, it means shaping my own operating system on Omarchy and publishing what I make as open source.
 
 ---
 
-### MY WORK
+### AT WORK
 
-- **[VinSolutions Mobile redesign](https://mbitopm.com/work):** new navigation and dashboard. DAU up 13%.
-- **GenAI unified inbox:** text, email, and calls in one mobile timeline, launched to about 6,600 dealers.
-- **12+ epics shipped,** including bottom navigation, navigation customization, appointment improvements, and biometric login.
-
----
-
-### AGENTIC DEVELOPMENT EXAMPLES
-
-- **[SoleDesires](https://mbitopm.com/soledesires):** a sneaker valuation tool I built end to end with agentic AI.
-- **Prototypes in production code:** I built navigation customization and a manager dashboard on the iOS sprint branch before development began. Both shipped.
-- **Spec-driven development:** I started the practice with GitHub Spec Kit, and the mobile team adopted it.
+- **I prototype in the production codebase.** Before development starts, I build the feature with agents on a sprint branch, so the team reacts to a working build instead of a document.
+- **I start from real data.** Customer conversations, usage analytics and app reviews come first, and I score the problem before picking a solution.
+- **I write specs agents can build from.** I brought spec-driven development with GitHub Spec Kit to the mobile team, and it's how we work now.
+- **I use agents to check the code.** They read the codebase for feasibility and missing telemetry, and engineers verify every finding.
+- **Agents draft. I decide.** A human approves every action.
 
 ---
 
-### HOW I WORK
+### ON MY OWN
 
-1. **Start from real conversations and real data.** Transcripts, usage analytics, app reviews.
-2. **Score the problem before picking a solution.** Impact, evidence, feasibility.
-3. **Check the code.** Agents read the codebase for feasibility and missing telemetry. Engineers verify every finding.
-4. **Build it.** A working prototype ends the debate.
-5. **A human approves every action.** Agents draft. I send.
+Open source (MIT), all three in the official [Omarchy plugin marketplace](https://plugins.omarchy.org):
 
----
+- **[Agent Corner](https://github.com/MobitoTg/omarchy-agentcorner):** chat with your coding agent from the bar and Allow or Deny every change.
+- **[Drive Browser](https://github.com/MobitoTg/omarchy-drive-browser):** browse an SD card or USB drive as thumbnails and drag files out.
+- **[Playbar](https://github.com/MobitoTg/omarchy-playbar):** music controls and a scrolling song title in the bar.
 
-### CAREER
-
-| | |
-|---|---|
-| **2025 to present** | Product Manager II, VinSolutions Mobile · Cox Automotive |
-| **2020 to 2025** | Manager, Client Implementation · Cox Automotive |
-| **2018 to 2020** | Supervisor, Client Care / Operations · Cox Automotive |
-| **2012 to 2018** | Assistant Store Manager · Nike |
-
-MBA, Project Management · BA, English Literature · CSPO · Six Sigma Green Belt · Human-Centered Design Practitioner
+Also: **[SoleDesires](https://mbitopm.com/soledesires)**, a sneaker valuation tool I built end to end with agents.
 
 ---
 
-### TOOLS
+### BACKGROUND
 
-Claude · Claude Code · MCP · GitHub Spec Kit · GitHub · Figma · Pendo · New Relic · LaunchDarkly · Jira · Rally · Salesforce
+Product Manager II, VinSolutions Mobile · Cox Automotive. 14 years in operations and product.
+
+MBA, Project Management · BA, English Literature · CSPO · Six Sigma Green Belt
+
+**Tools:** Claude Code · MCP · GitHub Spec Kit · Figma · Pendo · LaunchDarkly · Jira
